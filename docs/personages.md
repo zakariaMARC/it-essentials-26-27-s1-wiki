@@ -1,11 +1,11 @@
 # Personages
 
-De belangrijkste personages uit dit universum.
+Dit zijn enkele belangrijke agents in valorant.
 
-Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verder aan tot ze er **minstens vijf** bevat.
-
-| Naam | Rol | Eerste verschijning |
-|---|---|---|
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
+| Naam      | Rol        | Eerste verschijning |
+| --------- | ---------- | ------------------- |
+| jett      | duelist    | 7 april, 2020       |
+| brimstone | controller | 7 april, 2020       |
+| phoenix   | duelist    | 7 april, 2020       |
+| chamber   | sentinel   | 16 november, 2021   |
+| tejo      | initiator  | 8 januari, 2025     |
